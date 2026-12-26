@@ -7,7 +7,7 @@
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
 **• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
-**• Environment:** SailPoint IIQ, GitHub, CSV File | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
+**• Environment:** Okta Workforce, REST API, Terraform, GitHub | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V4.png)
