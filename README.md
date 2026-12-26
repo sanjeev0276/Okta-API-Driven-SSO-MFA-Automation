@@ -53,7 +53,6 @@
 * API proves it: GET group + members = 200 Success.  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
-<br>
  
  #### Architecture Diagram
 ![Architecture-Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
