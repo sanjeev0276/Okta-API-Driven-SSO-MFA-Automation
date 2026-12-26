@@ -48,16 +48,16 @@
 <a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: AD-Okta Sync API Automation
 **🔑 Key Learnings and Takeaways:**
-* HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
-* One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
-* Aggregation builds the Cube, it does not give access. Example: Asha is Joiner Ready in IIQ, but she has no account yet.   
+* OAuth > SSWS: Private Key JWT gets Bearer token. No shared secret.
+* Group = Access: Asha in SSO group. Ravi in MFA group.
+* API proves it: GET group + members = 200 Success.  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
 <br>
  
  #### Architecture Diagram
 ![Architecture-Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
-#### Identity Foundation
+
 * **HR-Source-Config:**  
   ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
 * **Aggregation-Success:**  
