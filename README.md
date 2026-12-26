@@ -10,7 +10,7 @@
 **• Environment:** Okta Workforce, REST API, Terraform, GitHub | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
- ![Architecture_Overview](Overall-Architecture-Diagram.png)
+ ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
  
 --- 
 ### 🧭 Quick Navigation and Status
