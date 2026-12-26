@@ -1,1 +1,195 @@
+## 📦 SailPoint-IIQ IGA Fundamentals Project    
+[![SailPoint](https://img.shields.io/badge/SailPoint-IdentityIQ-0033A0?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![IGA](https://img.shields.io/badge/IGA-Governance-0A2A5A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![JML](https://img.shields.io/badge/JML-Lifecycle-1A5D1A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![RBAC](https://img.shields.io/badge/RBAC-Entitlements-2E86C1?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 
+**• Author:** Sanjeev Shrestha | DFW, TX  
+**• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
+**• Environment:** SailPoint IIQ, GitHub, CSV File | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
+**• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
+### 🗺️ Overall Architecture Overview 
+ ![Architecture_Overview](Overall-Architecture-Diagram-V4.png)
+  
+--- 
+### 🧭 Quick Navigation and Status
+<a id="lab-execution-status"></a>
+|Lab|Key Area|Done|
+|-|-|-|
+|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|Identity Foundation|✅|
+|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|RBAC and Entitlements|✅|
+|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|SoD and Policy Violations|✅|
+|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|Access Certification and Requests|✅|
+
+---
+### 📈 Summary and Business Impact
+* **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
+* **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
+* **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
+* **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
+* **Every recorded access decision is traceable (Lab 4):** Managers reviewed access, approved or revoked it. Full history saved — who, what, when. 
+---
+### 🛠️ Key Skills Demonstrated
+* Identity Foundation , SailPoint IIQ , Identity Cube , Aggregation & Correlation
+* RBAC , Entitlements , HR Source , File Connector , Roles
+* SoD , Policy Violations , Remediation
+* Access Certification , Requests , JML Lifecycle
+  
+### 🧰 Technologies Used
+| Category | Technologies |
+|-----------|-------------|
+| IGA Platform | SailPoint IdentityIQ (IIQ) |
+| Identity Source | HR system via Delimited File Connector (HR_Feed.csv) |
+| Access Model | RBAC, Roles, Entitlements |
+| Governance | SoD Policy, Access Certification |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
+
+<a id="lab-1-RBAC-Model"></a>
+### 🔍 Lab 1: Identity Foundation
+**🔑 Key Learnings and Takeaways:**
+* HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
+* One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
+* Aggregation builds the Cube, it does not give access. Example: Asha is Joiner Ready in IIQ, but she has no account yet.   
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
+<br>
+ 
+ #### Architecture Diagram
+![Architecture_Diagram](Lab01-Identity-Foundation/Screenshots/Architecture_Diagram.png)
+#### Identity Foundation
+* **HR-Source-Config:**  
+  ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
+* **Aggregation-Success:**  
+  ![Aggregation-Success](Lab01-Identity-Foundation/Screenshots/Aggregation-Success.png)
+* **Identity-Cubes-List:**  
+  ![Identity-Cubes-List](Lab01-Identity-Foundation/Screenshots/Identity-Cubes-List.png)
+* **Asha-Cube-Detail:**  
+  ![Asha-Cube-Detail](Lab01-Identity-Foundation/Screenshots/Asha-Cube-Detail.png)
+* **Mover-Test-Ravi-Before (Department: Finance):**  
+  ![Mover-Test-Ravi-Before](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-Before.png)
+* **Mover-Test-Ravi-After (Department: IT):**  
+  ![Mover-Test-Ravi-After](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-After.png)
+* **Leaver-Test-Contractor-Before (Status: Active):**  
+  ![Leaver-Test-Contractor-Before](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-Before.png)
+* **Leaver-Test-Contractor-After (Status: Terminated):**  
+  ![Leaver-Test-Contractor-After](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-After.png)
+  
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+<a id="lab-2-SAML-SSO-Integration"></a>
+### 🔍 Lab 2: RBAC and Entitlements
+**🔑 Key Learnings and Takeaways:**
+* Role = Bundle. Give 1 Role, get all access inside.
+* Department decides access. Finance = Finance-Base. IT = IT-Base. That scales.
+* A move is 2 actions (Add, Remove).Ravi got IT-Base. He be removed from Finance-Base.If skipped removal, he keeps old access.
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
+
+<br>
+
+#### Architecture Diagram
+![Architecture Diagram](Lab02-RBAC-Entitlements/Screenshots/Architecture_Diagram.png)
+
+* **Finance-Role:**  
+  ![Finance-Role](Lab02-RBAC-Entitlements/Screenshots/Finance-Role.png)
+* **IT-Role:**  
+  ![IT-Role](Lab02-RBAC-Entitlements/Screenshots/IT-Role.png)
+* **Ravi-Roles:**  
+  ![Ravi-Roles](Lab02-RBAC-Entitlements/Screenshots/Ravi-Roles.png)
+* **Asha-Roles:**  
+  ![Asha-Roles](Lab02-RBAC-Entitlements/Screenshots/Asha-Roles.png)
+* **Maya-Roles:**  
+  ![Maya-Roles](Lab02-RBAC-Entitlements/Screenshots/Maya-Roles.png)
+* **Temp-Roles:**  
+  ![Temp-Roles](Lab02-RBAC-Entitlements/Screenshots/Temp-Roles.png)
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+<a id="lab-3-MFA-Policy"></a>
+### 🔍 Lab 3: SoD and Policy Violations
+**🔑 Key Learnings and Takeaways:**
+* Don't let one person do both jobs. Asha could make a payment and approve it herself. That's fraud. SoD says no
+* A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
+* Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
+
+<br>
+
+#### Architecture Diagram
+![Architecture Diagram](Lab03-SoD-Policy-Violations/Screenshots/Architecture-Diagram.png)
+
+* **Entitlements-Created:**  
+  ![Entitlements-Created](Lab03-SoD-Policy-Violations/Screenshots/Entitlements-Created.png)
+* **SoD-Policy-List:**  
+  ![SoD-Policy-List](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy-List.png)
+* **SoD-Policy:**  
+  ![SoD-Policy](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy.png)
+* **Asha-Violation-Found:**  
+  ![Asha-Violation-Found](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Found.png)
+* **Asha-Violation-Fixed:**  
+  ![Asha-Violation-Fixed](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Fixed.png)
+
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+<a id="lab-4-JML-Lifecycle"></a>
+### 🔍 Lab 4: Access Certification and Requests
+**🔑 Key Learnings and Takeaways:**
+* A review is a check-up. Manager asks: Do they still need this? Yes — approve. No — revoke.
+* Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
+* Access should be asked for. Asha asked for Finance-Reports-Read. Manager approved/granted it. Auditors check: who asked, approved, when.
+<details>
+<summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
+
+<br>
+
+#### Architecture Diagram
+![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture-Diagram.png)
+
+* **Identity-Warehouse-Managers:**  
+  ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
+
+* **Certification-Campaign:**  
+ ![Certification-Campaign](Lab04-Access-Certification-And-Requests/Screenshots/Certification-Campaign.png)  
+
+* **Manager-Decision:**  
+  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)
+  
+* **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
+  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab04-Access-Certification-And-Requests/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
+
+* **Access-Request-Approved:**  
+  ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
+</details>
+
+---
+### [↑ Back to Lab Execution Status](#lab-execution-status)
+
+### 📊 Project Metrics
+**Scope:**  Lab demo with 4 fictional identities.Built to show full IGA lifecycle, not production scale.
+| Metric | Count |
+| --- | --- |
+| Identities Managed | 4 |
+| Roles Created | 2 |
+| Entitlements Created | 5+ |
+| SoD Violations Found | 1 |
+| Certification Completed | 1 |
+
+### 🏢 Real-World Enterprise Mapping
+| Lab | Enterprise Use Case |
+|------|------|
+| 👥 Lab 1 | HR Authoritative Source |
+| 🔑 Lab 2 | Birthright Access |
+| ⚖️ Lab 3 | Compliance Controls |
+| ✍️ Lab 4 | Quarterly Access Reviews |
+
+---
+**🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
