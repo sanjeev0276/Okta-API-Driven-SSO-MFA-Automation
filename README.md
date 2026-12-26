@@ -1,4 +1,4 @@
-## 📦 SailPoint-IIQ IGA Fundamentals Project    
+## 📦 Okta: API-Driven SSO/MFA Automation    
 [![SailPoint](https://img.shields.io/badge/SailPoint-IdentityIQ-0033A0?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 [![IGA](https://img.shields.io/badge/IGA-Governance-0A2A5A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
 [![JML](https://img.shields.io/badge/JML-Lifecycle-1A5D1A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
