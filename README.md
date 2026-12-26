@@ -56,7 +56,7 @@
 <br>
  
  #### Architecture Diagram
-![Architecture_Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
+![Architecture-Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
 #### Identity Foundation
 * **HR-Source-Config:**  
   ![HR-Source-Config](Lab01-Identity-Foundation/Screenshots/HR-Source-Config.png)
