@@ -61,19 +61,16 @@
   ![SSWS-First-API-Success](Lab01-AD-Okta-Sync-API-Automation/Screenshots/SSWS-First-API-Success.png)
 * **OAuth-Service-App-Scopes:**  
   ![OAuth-Service-App-Scopes](Lab01-AD-Okta-Sync-API-Automation/Screenshots/OAuth-Service-App-Scopes.png)
-* **Identity-Cubes-List:**  
-  ![Identity-Cubes-List](Lab01-Identity-Foundation/Screenshots/Identity-Cubes-List.png)
-* **Asha-Cube-Detail:**  
-  ![Asha-Cube-Detail](Lab01-Identity-Foundation/Screenshots/Asha-Cube-Detail.png)
-* **Mover-Test-Ravi-Before (Department: Finance):**  
-  ![Mover-Test-Ravi-Before](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-Before.png)
-* **Mover-Test-Ravi-After (Department: IT):**  
-  ![Mover-Test-Ravi-After](Lab01-Identity-Foundation/Screenshots/Mover-Test-Ravi-After.png)
-* **Leaver-Test-Contractor-Before (Status: Active):**  
-  ![Leaver-Test-Contractor-Before](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-Before.png)
-* **Leaver-Test-Contractor-After (Status: Terminated):**  
-  ![Leaver-Test-Contractor-After](Lab01-Identity-Foundation/Screenshots/Leaver-Test-Contractor-After.png)
-  
+* **Okta-Api-Automation:**  
+  ![okta-api-automation](Lab01-AD-Okta-Sync-API-Automation/Screenshots/okta-api-automation.png)
+* **Okta-Joiner-Active-Profile:**  
+  ![Okta-Joiner-Active-Profile](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-Joiner-Active-Profile.png)
+* **API-Verify-User-Group:**  
+  ![API-Verify-User-Group](Lab01-AD-Okta-Sync-API-Automation/Screenshots/API-Verify-User-Group.png)
+* **Okta-Mover-API-Verified:**  
+  ![Okta-Mover-API-Verified](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-Mover-API-Verified.png)
+* **Okta-APIs-Used-In-Lab01:**  
+  ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)
 </details>
 
 ---
