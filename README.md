@@ -1,9 +1,9 @@
 ## 📦 Okta: API-Driven SSO/MFA Automation    
-[![SailPoint](https://img.shields.io/badge/SailPoint-IdentityIQ-0033A0?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![IGA](https://img.shields.io/badge/IGA-Governance-0A2A5A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![JML](https://img.shields.io/badge/JML-Lifecycle-1A5D1A?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![RBAC](https://img.shields.io/badge/RBAC-Entitlements-2E86C1?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
-[![Certification](https://img.shields.io/badge/Access-Certification-6C3483?style=flat-square)](https://github.com/sanjeev0276/SailPoint-IIQ-IGA-Fundamentals)
+[![Okta](https://img.shields.io/badge/Okta-Workforce-00297A?style=flat-square)](https://github.com/sanjeev0276)
+[![SSO](https://img.shields.io/badge/SSO-SAML_OIDC-007DC1?style=flat-square)](https://github.com/sanjeev0276)
+[![MFA](https://img.shields.io/badge/MFA-Policies-1A5D1A?style=flat-square)](https://github.com/sanjeev0276)
+[![API](https://img.shields.io/badge/API--Driven-REST-6C3483?style=flat-square)](https://github.com/sanjeev0276)
+[![Terraform](https://img.shields.io/badge/Terraform-SOC_2-844FBA?style=flat-square)](https://github.com/sanjeev0276)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
 **• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
