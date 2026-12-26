@@ -17,10 +17,10 @@
 <a id="lab-execution-status"></a>
 |Lab|Key Area|Done|
 |-|-|-|
-|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|Identity Foundation|✅|
-|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|RBAC and Entitlements|✅|
-|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|SoD and Policy Violations|✅|
-|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|Access Certification and Requests|✅|
+|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|AD-Okta Sync APIAutomation|✅|
+|[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|OIDC-SSO App Integration|✅|
+|[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|MFA Authentication Policy Automation|✅|
+|[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|Leaver Audit Logging Automation|✅|
 
 ---
 ### 📈 Summary and Business Impact
