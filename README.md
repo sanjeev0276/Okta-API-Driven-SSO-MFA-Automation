@@ -77,11 +77,11 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 <a id="lab-2-SAML-SSO-Integration"></a>
-### 🔍 Lab 2: RBAC and Entitlements
+### 🔍 Lab 2: OIDC-SSO App Integration
 **🔑 Key Learnings and Takeaways:**
-* Role = Bundle. Give 1 Role, get all access inside.
-* Department decides access. Finance = Finance-Base. IT = IT-Base. That scales.
-* A move is 2 actions (Add, Remove).Ravi got IT-Base. He be removed from Finance-Base.If skipped removal, he keeps old access.
+* OIDC + PKCE: Auth Code flow. Secure SSO login.
+* Group = App Access: AD SSO group assigned to app. 
+* Token proves it: ID token shows iss, aud, exp, sub, groups.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 
