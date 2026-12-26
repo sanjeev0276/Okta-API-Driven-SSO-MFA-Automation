@@ -1,0 +1,16 @@
+Project Name: Okta-API-Driven-SSO-MFA-Automation
+
+Lab 01: Users/Groups API Automation, 6 screenshots.
+Lab 02: OIDC SSO App Integration, 5 screenshots.
+Lab 03: MFA Authentication Policy Automation, 5 screenshots.
+Lab 04: Leaver Automation and Audit Logging, 6 screenshots.
+
+Total: 4 labs and 22 planned screenshots.
+
+
+3 key Take Away and Learning
+1) OAuth > SSWS: Private key JWT gets Bearer token. No shared secret.
+2) Group = Access: Asha in SSO group. Ravi in MFA group.
+3) API proves it: GET group + members = 200 Success.
+
+ 
