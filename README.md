@@ -17,7 +17,7 @@
 <a id="lab-execution-status"></a>
 |Lab|Key Area|Done|
 |-|-|-|
-|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|AD-Okta Sync APIAutomation|✅|
+|[**Go to Lab01  ➡️**](#lab-1-RBAC-Model)|AD-Okta Sync API Automation|✅|
 |[**Go to Lab02  ➡️**](#lab-2-SAML-SSO-Integration)|OIDC-SSO App Integration|✅|
 |[**Go to Lab03  ➡️**](#lab-3-MFA-Policy)|MFA Authentication Policy Automation|✅|
 |[**Go to Lab04  ➡️**](#lab-4-JML-Lifecycle)|Leaver Audit Logging Automation|✅|
@@ -46,7 +46,7 @@
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 <a id="lab-1-RBAC-Model"></a>
-### 🔍 Lab 1: AD-Okta Sync APIAutomation
+### 🔍 Lab 1: AD-Okta Sync API Automation
 **🔑 Key Learnings and Takeaways:**
 * HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
