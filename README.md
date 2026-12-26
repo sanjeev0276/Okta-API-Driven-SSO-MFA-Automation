@@ -46,7 +46,7 @@
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
 
 <a id="lab-1-RBAC-Model"></a>
-### 🔍 Lab 1: Identity Foundation
+### 🔍 Lab 1: AD-Okta Sync APIAutomation
 **🔑 Key Learnings and Takeaways:**
 * HR is the Authoritative Source: HR is the truth and SailPoint IIQ copies it. Every test starts in HR_Feed.csv. If HR is wrong, IIQ is wrong.
 * One EmployeeID = one person in SailPoint IIQ. Even if job, title, or email changes. Without it, a Mover becomes two people.
