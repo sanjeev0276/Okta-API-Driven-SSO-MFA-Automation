@@ -89,18 +89,18 @@
 #### Architecture Diagram
 ![Architecture-Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)
 
-* **Finance-Role:**  
-  ![Finance-Role](Lab02-OIDC-SSO-App-Integration/Screenshots/Finance-Role.png)
-* **IT-Role:**  
-  ![IT-Role](Lab02-RBAC-Entitlements/Screenshots/IT-Role.png)
-* **Ravi-Roles:**  
-  ![Ravi-Roles](Lab02-RBAC-Entitlements/Screenshots/Ravi-Roles.png)
-* **Asha-Roles:**  
-  ![Asha-Roles](Lab02-RBAC-Entitlements/Screenshots/Asha-Roles.png)
-* **Maya-Roles:**  
-  ![Maya-Roles](Lab02-RBAC-Entitlements/Screenshots/Maya-Roles.png)
-* **Temp-Roles:**  
-  ![Temp-Roles](Lab02-RBAC-Entitlements/Screenshots/Temp-Roles.png)
+* **OIDC-App-PKCE:**  
+  ![OIDC-App-PKCE](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-App-PKCE.png)
+* **OIDC-App-Group-Assignment:**  
+  ![OIDC-App-Group-Assignment](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-App-Group-Assignment.png)
+* **OIDC-SSO-Login-Success:**  
+  ![OIDC-SSO-Login-Success](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-SSO-Login-Success.png)
+* **OIDC-ID-Token-Claims:**  
+  ![OIDC-ID-Token-Claims](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-ID-Token-Claims.png)
+* **OIDC-Wrong-Redirect-Blocked:**  
+  ![OIDC-Wrong-Redirect-Blocked](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-Wrong-Redirect-Blocked.png)
+* **Okta-APIs-Used-In-Lab02:**  
+  ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)
 </details>
 
 ---
