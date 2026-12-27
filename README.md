@@ -89,9 +89,11 @@
 * OIDC + PKCE: Auth Code flow. Secure SSO login.
 * Group = App Access: AD SSO group assigned to app. 
 * Token proves it: ID token shows iss, aud, exp, sub, groups.
-* **💡 Python-Scripts-Used-In-Lab02:**
-  1) get_okta_token.py 2) verify_oidc_app.py 3) get_system_logs.py
-     
+##### 💡 Python-Scripts-Used-In-Lab02:
+    - get_okta_token.py
+    - verify_oidc_app.py
+    - get_system_logs.py
+
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
