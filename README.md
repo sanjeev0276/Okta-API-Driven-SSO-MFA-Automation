@@ -56,7 +56,7 @@
     - get_okta_token.py
     - verify_user_group.py
     - verify_mover.py
- * **Okta-APIs-Used-In-Lab01:**  
+ * **💡 Okta-APIs-Used-In-Lab01:**  
   ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)       
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
