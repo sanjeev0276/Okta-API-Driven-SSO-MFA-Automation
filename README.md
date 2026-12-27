@@ -56,7 +56,7 @@
     - get_okta_token.py
     - verify_user_group.py
     - verify_mover.py
- * **💡 Okta-APIs-Used-In-Lab01:**  
+**💡 Okta-APIs-Used-In-Lab01:**  
   ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)       
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
@@ -92,15 +92,14 @@
     - get_okta_token.py
     - verify_oidc_app.py
     - get_system_logs.py
-
+**💡 Okta-APIs-Used-In-Lab02:**  
+  ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
  
 #### Architecture Diagram
-![Architecture-Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)
-* **Okta-APIs-Used-In-Lab02:**  
-  ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)     
+![Architecture-Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)   
 * **OIDC-App-PKCE:**  
   ![OIDC-App-PKCE](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-App-PKCE.png)
 * **OIDC-App-Group-Assignment:**  
