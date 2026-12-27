@@ -85,8 +85,9 @@
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
+ 
 #### Architecture Diagram
-![Architecture Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)
+![Architecture-Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)
 
 * **Finance-Role:**  
   ![Finance-Role](Lab02-OIDC-SSO-App-Integration/Screenshots/Finance-Role.png)
