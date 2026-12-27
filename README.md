@@ -116,11 +116,11 @@
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 <a id="lab-3-MFA-Policy"></a>
-### 🔍 Lab 3: SoD and Policy Violations
+### 🔍 Lab 3: MFA-Authentication-Policy-Automation
 **🔑 Key Learnings and Takeaways:**
-* Don't let one person do both jobs. Asha could make a payment and approve it herself. That's fraud. SoD says no
-* A violation is a warning, not an error. It flagged Asha's risky setup before it became real fraud. It shows where to look.
-* Find it, fix it, prove it. SoD sets the rule. Violation proves it works. Remove the extra access, re-check clean, loop closed.
+* Group = Who needs MFA AD group SG-Okta-MFA-Required syncs to Okta.
+* 2 Policies, 2 Jobs Enrollment = who must enroll. App sign-in = when MFA is asked.
+* Token proves it: ID token shows iss, aud, exp, sub, groups.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 
