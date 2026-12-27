@@ -52,7 +52,10 @@
 * Group = Access: Asha in SSO group. Ravi in MFA group.
 * API proves it: GET group + members = 200 Success.
 * 💡 Python-Scripts-Used-In-Lab01:
-   1) generate_key.py 2) get_okta_token.py 3) verify_user_group.py 4) verify_mover.py
+   1) generate_key.py
+   2) get_okta_token.py
+   3) verify_user_group.py
+   4) verify_mover.py
       
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
