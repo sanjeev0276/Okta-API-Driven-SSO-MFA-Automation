@@ -59,7 +59,8 @@
  
  #### Architecture Diagram
 ![Architecture-Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
-
+* **Okta-APIs-Used-In-Lab01:**  
+  ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)  
 * **SSWS-First-API-Success: PostMan**   
   ![SSWS-First-API-Success](Lab01-AD-Okta-Sync-API-Automation/Screenshots/SSWS-First-API-Success.png)
 * **OAuth-Service-App-Scopes:**  
@@ -72,8 +73,7 @@
   ![API-Verify-User-Group](Lab01-AD-Okta-Sync-API-Automation/Screenshots/API-Verify-User-Group.png)
 * **Okta-Mover-API-Verified:**  
   ![Okta-Mover-API-Verified](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-Mover-API-Verified.png)
-* **Okta-APIs-Used-In-Lab01:**  
-  ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)
+
       
 </details>
 
@@ -95,7 +95,8 @@
  
 #### Architecture Diagram
 ![Architecture-Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture-Diagram.png)
-
+* **Okta-APIs-Used-In-Lab02:**  
+  ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)     
 * **OIDC-App-PKCE:**  
   ![OIDC-App-PKCE](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-App-PKCE.png)
 * **OIDC-App-Group-Assignment:**  
@@ -106,9 +107,7 @@
   ![OIDC-ID-Token-Claims](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-ID-Token-Claims.png)
 * **OIDC-Wrong-Redirect-Blocked:**  
   ![OIDC-Wrong-Redirect-Blocked](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-Wrong-Redirect-Blocked.png)
-* **Okta-APIs-Used-In-Lab02:**  
-  ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)
-     
+
 </details>
 
 ---
