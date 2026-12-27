@@ -84,14 +84,12 @@
 * Token proves it: ID token shows iss, aud, exp, sub, groups.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
-
 <br>
-
 #### Architecture Diagram
-![Architecture Diagram](Lab02-RBAC-Entitlements/Screenshots/Architecture_Diagram.png)
+![Architecture Diagram](Lab02-OIDC-SSO-App-Integration/Screenshots/Architecture_Diagram.png)
 
 * **Finance-Role:**  
-  ![Finance-Role](Lab02-RBAC-Entitlements/Screenshots/Finance-Role.png)
+  ![Finance-Role](Lab02-OIDC-SSO-App-Integration/Screenshots/Finance-Role.png)
 * **IT-Role:**  
   ![IT-Role](Lab02-RBAC-Entitlements/Screenshots/IT-Role.png)
 * **Ravi-Roles:**  
