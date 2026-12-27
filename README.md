@@ -57,7 +57,7 @@
  #### Architecture Diagram
 ![Architecture-Diagram](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Architecture-Diagram.png)
 
-* **SSWS-First-API-Success:**   
+* **SSWS-First-API-Success: PostMan**   
   ![SSWS-First-API-Success](Lab01-AD-Okta-Sync-API-Automation/Screenshots/SSWS-First-API-Success.png)
 * **OAuth-Service-App-Scopes:**  
   ![OAuth-Service-App-Scopes](Lab01-AD-Okta-Sync-API-Automation/Screenshots/OAuth-Service-App-Scopes.png)
