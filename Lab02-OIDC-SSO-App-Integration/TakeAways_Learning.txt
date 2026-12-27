@@ -1,29 +1,17 @@
-Project 3 — SailPoint IIQ API-Driven IGA Automation
+Project Name: Okta-API-Driven-SSO-MFA-Automation
 
-1. Lab 1 — Secure API Integration
-OAuth authentication, service account permissions, SCIM identity retrieval, Python API client.
-Deliverable: Working Postman collection and Python identity lookup scrip.&#32;
+Lab 01: Users/Groups API Automation, 6 screenshots.
+Lab 02: OIDC SSO App Integration, 5 screenshots.
+Lab 03: MFA Authentication Policy Automation, 5 screenshots.
+Lab 04: Leaver Automation and Audit Logging, 6 screenshots.
 
-2. Lab 2 — Identity, Roles and Entitlement Validation
-Retrieve identity attributes, roles and entitlements; validate access against department and job function.
-Deliverable: Python access validation with both approved and rejected test cases. 
+Total: 4 labs and 22 planned screenshots.
 
-3. Lab 3 — Access Request and Approval Workflow
-Submit an access request from a simulated HR portal, launch an actual configured IIQ workflow, and capture its approval and execution status.
-Deliverable: Working request-to-workflow demonstration 
+3 key Take Away and Learning:
 
-4. Lab 4 — SoD, Governance and Audit
-Check policy violations, capture workflow outcomes, and generate an audit report.
-Deliverable: Python-generated governance and audit report with test evidence.
+1. OIDC + PKCE: Auth Code flow. Secure SSO login.
 
-3 key Take Away and Learning
-1. HR is the start.
-HR has the true list of people. If HR says someone joined, moved, or left, everything else should follow that. If HR data is wrong, AD and Entra ID will be wrong too.
+2. Group = App Access: AD SSO group assigned to app. 
 
-2. AD is the middle.
-We used PowerShell to make all 5 users in AD in one go. No clicking one by one, no typing mistakes. AD holds the users, groups, and passwords for the office network.
+3. Token proves it: ID token shows iss, aud, exp, sub, groups.
 
-3. Entra Connect is the bridge.
-Entra Connect copied the AD users to Entra ID automatically. We did not copy them by hand. So now one change in AD can show up in the cloud too.
-
- 
