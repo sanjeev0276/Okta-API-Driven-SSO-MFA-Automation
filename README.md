@@ -72,7 +72,8 @@
 * **Okta-APIs-Used-In-Lab01:**  
   ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)
 * **Python-Scripts-Used-In-Lab01:**
-  1. generate_key.py 2. get_okta_token.py 3. verify_user_group.py 4. verify_mover.py
+   1) generate_key.py 2) get_okta_token.py 3) verify_user_group.py 4) verify_mover.py
+      
 </details>
 
 ---
@@ -103,8 +104,9 @@
   ![OIDC-Wrong-Redirect-Blocked](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-Wrong-Redirect-Blocked.png)
 * **Okta-APIs-Used-In-Lab02:**  
   ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)
-* **Python-Scripts-Used-In-Lab01:**
+* **Python-Scripts-Used-In-Lab02:**
   1) get_okta_token.py 2) verify_oidc_app.py 3) get_system_logs.py
+     
 </details>
 
 ---
