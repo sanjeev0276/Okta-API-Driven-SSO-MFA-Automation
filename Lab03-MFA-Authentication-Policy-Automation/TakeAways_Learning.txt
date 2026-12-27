@@ -1,0 +1,17 @@
+Project Name: Okta-API-Driven-SSO-MFA-Automation
+
+Lab 01: Users/Groups API Automation, 6 screenshots.
+Lab 02: OIDC SSO App Integration, 5 screenshots.
+Lab 03: MFA Authentication Policy Automation, 5 screenshots.
+Lab 04: Leaver Automation and Audit Logging, 6 screenshots.
+
+Total: 4 labs and 22 planned screenshots.
+
+3 key Take Away and Learning:
+
+1. Group = Who needs MFA AD group SG-Okta-MFA-Required syncs to Okta.
+
+2. 2 Policies, 2 Jobs Enrollment = who must enroll. App sign-in = when MFA is asked. 
+
+3. Token proves it: ID token shows iss, aud, exp, sub, groups.
+
