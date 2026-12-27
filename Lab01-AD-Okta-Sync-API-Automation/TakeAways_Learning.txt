@@ -7,7 +7,6 @@ Lab 04: Leaver Automation and Audit Logging, 6 screenshots.
 
 Total: 4 labs and 22 planned screenshots.
 
-
 3 key Take Away and Learning
 1) OAuth > SSWS: Private key JWT gets Bearer token. No shared secret.
 2) Group = Access: Asha in SSO group. Ravi in MFA group.
