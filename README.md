@@ -72,7 +72,7 @@
 * **Okta-APIs-Used-In-Lab01:**  
   ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)
 * **Python-Scripts-Used-In-Lab01:**
-  1) generate_key.py 2) get_okta_token.py 3) verify_user_group.py 4) verify_mover.py
+  1. generate_key.py 2. get_okta_token.py 3. verify_user_group.py 4. verify_mover.py
 </details>
 
 ---
