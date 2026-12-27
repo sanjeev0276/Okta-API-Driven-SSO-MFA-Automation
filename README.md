@@ -50,7 +50,10 @@
 **🔑 Key Learnings and Takeaways:**
 * OAuth > SSWS: Private Key JWT gets Bearer token. No shared secret.
 * Group = Access: Asha in SSO group. Ravi in MFA group.
-* API proves it: GET group + members = 200 Success.  
+* API proves it: GET group + members = 200 Success.
+* **📢 Python-Scripts-Used-In-Lab01:**
+   1) generate_key.py 2) get_okta_token.py 3) verify_user_group.py 4) verify_mover.py
+      
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 1 Diagrams And Screenshots ➡️</strong></summary>
  
@@ -71,8 +74,6 @@
   ![Okta-Mover-API-Verified](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-Mover-API-Verified.png)
 * **Okta-APIs-Used-In-Lab01:**  
   ![Okta-APIs-Used-In-Lab01](Lab01-AD-Okta-Sync-API-Automation/Screenshots/Okta-APIs-Used-In-Lab01.png)
-* **📢 Python-Scripts-Used-In-Lab01:**
-   1) generate_key.py 2) get_okta_token.py 3) verify_user_group.py 4) verify_mover.py
       
 </details>
 
@@ -85,6 +86,9 @@
 * OIDC + PKCE: Auth Code flow. Secure SSO login.
 * Group = App Access: AD SSO group assigned to app. 
 * Token proves it: ID token shows iss, aud, exp, sub, groups.
+* **📢 Python-Scripts-Used-In-Lab02:**
+  1) get_okta_token.py 2) verify_oidc_app.py 3) get_system_logs.py
+     
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 2 Diagrams And Screenshots ➡️</strong></summary>
 <br>
@@ -104,8 +108,6 @@
   ![OIDC-Wrong-Redirect-Blocked](Lab02-OIDC-SSO-App-Integration/Screenshots/OIDC-Wrong-Redirect-Blocked.png)
 * **Okta-APIs-Used-In-Lab02:**  
   ![Okta-APIs-Used-In-Lab02](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab02.png)
-* **📢 Python-Scripts-Used-In-Lab02:**
-  1) get_okta_token.py 2) verify_oidc_app.py 3) get_system_logs.py
      
 </details>
 
