@@ -51,7 +51,7 @@
 * OAuth > SSWS: Private Key JWT gets Bearer token. No shared secret.
 * Group = Access: Asha in SSO group. Ravi in MFA group.
 * API proves it: GET group + members = 200 Success.
- ### 💡 Python-Scripts-Used-In-Lab01:
+ ##### 💡 Python-Scripts-Used-In-Lab01:
     - generate_key.py
     - get_okta_token.py
     - verify_user_group.py
