@@ -3,7 +3,7 @@
 [![SSO](https://img.shields.io/badge/SSO-SAML_OIDC-007DC1?style=flat-square)](https://github.com/sanjeev0276)
 [![MFA](https://img.shields.io/badge/MFA-Policies-1A5D1A?style=flat-square)](https://github.com/sanjeev0276)
 [![API](https://img.shields.io/badge/API--Driven-REST-6C3483?style=flat-square)](https://github.com/sanjeev0276)
-[![Terraform](https://img.shields.io/badge/Terraform-SOC_2-844FBA?style=flat-square)](https://github.com/sanjeev0276)
+[![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square)](https://github.com/sanjeev0276)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
 **• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
@@ -24,10 +24,10 @@
 
 ---
 ### 📈 Summary and Business Impact
-* **AD users and groups synced to Okta (Lab 1):** Joiner and mover verified by Python API.
-* **OIDC SSO OIDC app integrated with Okta SSO (Lab 2):** Group-based assignment.Login verified in logs. 
-* **MFA Policy Enrollment policy + authentication policy (Lab 3):** Okta Verify required.
-* **Leaver Audit Logging Leaver deactivated by API (Lab 4):** Sessions revoked, 204. ACTIVE → DEPROVISIONED.
+* **Lab 1 | Identity Integration:** AD → Okta sync; Python API verified joiner/mover.
+* **Lab 2 | SSO:** OIDC integration; group-based app access and login verified. 
+* **Lab 3 | MFA:** Enrollment and authentication policies; Okta Verify enforcement tested.
+* **Lab 4 | Leaver:** API deactivation, session revocation and denied login verified in System Logs.
 ---
 
 ### 🛠️ Key Skills Demonstrated
@@ -131,8 +131,7 @@
    - get_mfa_logs_factors.py
    - rescue_remove_me_from_mfa_group.py
    - get_embed_link.py
-   - get_oidc_login_url.py
-   - get_embed_link.py
+   - get_oidc_login_url.py 
      
 **💡 Okta-APIs-Used-In-Lab03:**  
   ![Okta-APIs-Used-In-Lab03](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Okta-APIs-Used-In-Lab03.png)  
@@ -191,7 +190,7 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 📊 Project Metrics
-**Scope:** Lab demo with 1 fictional identity and 2 AD groups. Built to show full Okta SSO/MFA lifecycle, not production scale.
+**Scope:** Lab demo with 2 fictional identities and 2 AD groups. Built to show full Okta SSO/MFA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
 | Distinct Okta APIs | 16 |
