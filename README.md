@@ -39,11 +39,11 @@
 ### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| IGA Platform | SailPoint IdentityIQ (IIQ) |
-| Identity Source | HR system via Delimited File Connector (HR_Feed.csv) |
-| Access Model | RBAC, Roles, Entitlements |
-| Governance | SoD Policy, Access Certification |
-| AI-Assisted Engineering | Claude, ChatGPT, Copilot, Grok, Gemini |
+| Identity Provider | Okta Workforce Identity Cloud |
+| Directory | Microsoft Active Directory, Okta AD Agent |
+| Authentication | OIDC, OAuth 2.0, MFA, Okta Verify |
+| Automation | Python, REST APIs, Private-key JWT |
+| AI-Assisted Engineering | Claude, ChatGPT, Copilot |
 
 <a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: AD-Okta Sync API Automation
