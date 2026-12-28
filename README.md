@@ -171,7 +171,7 @@
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab04-Access-Certification-And-Requests/Screenshots/Architecture-Diagram.png)
+![Architecture Diagram](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Architecture-Diagram.png)
 
 * **Identity-Warehouse-Managers:**  
   ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
