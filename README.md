@@ -178,16 +178,14 @@
 
 #### Architecture Diagram
 ![Architecture Diagram](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Architecture-Diagram.png)
-* **Identity-Warehouse-Managers:**  
-  ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
-* **Certification-Campaign:**  
- ![Certification-Campaign](Lab04-Access-Certification-And-Requests/Screenshots/Certification-Campaign.png)  
-* **Manager-Decision:**  
-  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)  
-* **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
-  ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab04-Access-Certification-And-Requests/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
-* **Access-Request-Approved:**  
-  ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
+* **Leaver-After-API:**  
+  ![Leaver-After-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-After-API.png)  
+* **Leaver-Audit-Log-API:**  
+ ![Leaver-Audit-Log-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Audit-Log-API.png)  
+* **Leaver-Before-API:**  
+  ![Leaver-Before-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Before-API.png)  
+* **Leaver-Deactivate-Revoke-API:**  
+  ![Leaver-Deactivate-Revoke-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Deactivate-Revoke-API.png)
 </details>
 
 ---
