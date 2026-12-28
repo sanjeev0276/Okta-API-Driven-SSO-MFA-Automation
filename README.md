@@ -138,21 +138,23 @@
   ![Okta-APIs-Used-In-Lab03](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Okta-APIs-Used-In-Lab03.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
-<br>
- 
-#### Architecture Diagram 
-![Architecture Diagram](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Architecture-Diagram.png)
- * **Entitlements-Created:**  
-  ![Entitlements-Created](Lab03-SoD-Policy-Violations/Screenshots/Entitlements-Created.png)
-* **SoD-Policy-List:**  
-  ![SoD-Policy-List](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy-List.png)
-* **SoD-Policy:**  
-  ![SoD-Policy](Lab03-SoD-Policy-Violations/Screenshots/SoD-Policy.png)
-* **Asha-Violation-Found:**  
-  ![Asha-Violation-Found](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Found.png)
-* **Asha-Violation-Fixed:**  
-  ![Asha-Violation-Fixed](Lab03-SoD-Policy-Violations/Screenshots/Asha-Violation-Fixed.png)
 
+ #### Architecture Diagram 
+![Architecture Diagram](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Architecture-Diagram.png)
+ * **Authenticators-API:**  
+  ![Authenticators-API](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Authenticators-API.png)
+* **MFA-Enrollment-Policy-UI:**  
+  ![MFA-Enrollment-Policy-UI](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Enrollment-Policy-UI.png)
+* **MFA-Enrollment-Policy-API:**  
+  ![MFA-Enrollment-Policy-API](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Enrollment-Policy-API.png)
+* **MFA-Authentication-Policy-App-UI:**  
+  ![MFA-Authentication-Policy-App-UI](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Authentication-Policy-App-UI.png)
+* **MFA-Authentication-Policy-UI:**  
+  ![MFA-Authentication-Policy-UI](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Authentication-Policy-UI.png)
+* **MFA-Authentication-Policy-API:**  
+  ![MFA-Authentication-Policy-API](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Authentication-Policy-API.png)
+* **MFA-Logs-Factors-API:**  
+  ![MFA-Logs-Factors-API](Lab03-MFA-Authentication-Policy-Automation/Screenshots/MFA-Logs-Factors-API.png)
 </details>
 
 ---
