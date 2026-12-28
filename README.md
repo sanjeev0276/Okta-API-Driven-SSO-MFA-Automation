@@ -165,6 +165,14 @@
 * Leaver disabled in AD, deactivated in Okta by API. ACTIVE → DEPROVISIONED.
 * Deactivate is not enough. Revoke Okta sessions too. DELETE sessions = 204.
 * System Log proves it all. Deactivate, revoke, denied login. Audit evidence for SOC 2 mapping.
+##### 💡 Python-Scripts-Used-In-Lab04:    
+    - leaver_after.py
+    - leaver_audit_logs.py
+    - leaver_before.py
+    - leaver_deactivate.py
+**💡 Okta-APIs-Used-In-Lab04:**  
+  ![Okta-APIs-Used-In-Lab04](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Okta-APIs-Used-In-Lab04.png)  
+<details>
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
@@ -175,16 +183,12 @@
 
 * **Identity-Warehouse-Managers:**  
   ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
-
 * **Certification-Campaign:**  
  ![Certification-Campaign](Lab04-Access-Certification-And-Requests/Screenshots/Certification-Campaign.png)  
-
 * **Manager-Decision:**  
-  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)
-  
+  ![Manager-Decision](Lab04-Access-Certification-And-Requests/Screenshots/Manager-Decision.png)  
 * **Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements:**  
   ![Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements](Lab04-Access-Certification-And-Requests/Screenshots/Contractor-Revoked-Zero-ActiveRoles-And-ZeroEntitlements.png)
-
 * **Access-Request-Approved:**  
   ![Access-Request-Approved](Lab04-Access-Certification-And-Requests/Screenshots/Access-Request-Approved.png)
 </details>
