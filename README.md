@@ -132,6 +132,7 @@
    - rescue_remove_me_from_mfa_group.py
    - get_embed_link.py
    - get_oidc_login_url.py
+     
 **💡 Okta-APIs-Used-In-Lab03:**  
   ![Okta-APIs-Used-In-Lab03](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab03.png)  
 <details>
