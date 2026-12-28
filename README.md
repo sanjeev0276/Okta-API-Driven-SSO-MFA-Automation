@@ -173,7 +173,6 @@
 **💡 Okta-APIs-Used-In-Lab04:**  
   ![Okta-APIs-Used-In-Lab04](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Okta-APIs-Used-In-Lab04.png)  
 <details>
-<details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
