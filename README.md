@@ -45,15 +45,17 @@
 | Automation | Python, REST APIs, Private-key JWT |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot |
 
+ ##### 💡 Python-Scripts-Used-In-All-Labs:
+    - get_okta_token.py
+    - generate_key.py
+    
 <a id="lab-1-RBAC-Model"></a>
 ### 🔍 Lab 1: AD-Okta Sync API Automation
 **🔑 Key Learnings and Takeaways:**
 * OAuth > SSWS: Private Key JWT gets Bearer token. No shared secret.
 * Group = Access: Asha in SSO group. Ravi in MFA group.
 * API proves it: GET group + members = 200 Success.
- ##### 💡 Python-Scripts-Used-In-Lab01:
-    - generate_key.py
-    - get_okta_token.py
+ ##### 💡 Python-Scripts-Used-In-Lab01:    
     - verify_user_group.py
     - verify_mover.py
 **💡 Okta-APIs-Used-In-Lab01:**  
@@ -88,8 +90,7 @@
 * OIDC + PKCE: Auth Code flow. Secure SSO login.
 * Group = App Access: AD SSO group assigned to app. 
 * Token proves it: ID token shows iss, aud, exp, sub, groups.
-##### 💡 Python-Scripts-Used-In-Lab02:
-    - get_okta_token.py
+##### 💡 Python-Scripts-Used-In-Lab02:    
     - verify_oidc_app.py
     - get_system_logs.py
 **💡 Okta-APIs-Used-In-Lab02:**  
@@ -121,6 +122,18 @@
 * Group = Who needs MFA AD group SG-Okta-MFA-Required syncs to Okta.
 * 2 Policies, 2 Jobs Enrollment = who must enroll. App sign-in = when MFA is asked.
 * Token proves it: ID token shows iss, aud, exp, sub, groups.
+##### 💡 Python-Scripts-Used-In-Lab03:    
+   - get_authenticators.py
+   - get_mfa_group.py
+   - get_mfa_enrollment_policy.py
+   - get_access_policy.py
+   - create_mfa_test_user.py
+   - get_mfa_logs_factors.py
+   - rescue_remove_me_from_mfa_group.py
+   - get_embed_link.py
+   - get_oidc_login_url.py
+**💡 Okta-APIs-Used-In-Lab03:**  
+  ![Okta-APIs-Used-In-Lab03](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab03.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 
