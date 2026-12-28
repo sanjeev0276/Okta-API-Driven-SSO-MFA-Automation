@@ -3,7 +3,7 @@
 [![SSO](https://img.shields.io/badge/SSO-SAML_OIDC-007DC1?style=flat-square)](https://github.com/sanjeev0276)
 [![MFA](https://img.shields.io/badge/MFA-Policies-1A5D1A?style=flat-square)](https://github.com/sanjeev0276)
 [![API](https://img.shields.io/badge/API--Driven-REST-6C3483?style=flat-square)](https://github.com/sanjeev0276)
-[![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square)](https://github.com/sanjeev0276)
+[![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square)](https://github.com/sanjeev0276)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
 **• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
