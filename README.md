@@ -174,12 +174,10 @@
   ![Okta-APIs-Used-In-Lab04](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Okta-APIs-Used-In-Lab04.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
-
 <br>
 
 #### Architecture Diagram
 ![Architecture Diagram](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Architecture-Diagram.png)
-
 * **Identity-Warehouse-Managers:**  
   ![Identity-Warehouse-Managers](Lab04-Access-Certification-And-Requests/Screenshots/Identity-Warehouse-Managers.png)  
 * **Certification-Campaign:**  
