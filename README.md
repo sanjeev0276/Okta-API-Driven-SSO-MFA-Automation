@@ -121,7 +121,7 @@
 **🔑 Key Learnings and Takeaways:**
 * Group = Who needs MFA AD group SG-Okta-MFA-Required syncs to Okta.
 * 2 Policies, 2 Jobs Enrollment = who must enroll. App sign-in = when MFA is asked.
-* Token proves it: ID token shows iss, aud, exp, sub, groups.
+* Proof in Logs MFA success/failure shown in System Log + user factors API.
 ##### 💡 Python-Scripts-Used-In-Lab03:    
    - get_authenticators.py
    - get_mfa_group.py
