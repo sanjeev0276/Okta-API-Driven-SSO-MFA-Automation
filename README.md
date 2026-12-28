@@ -25,9 +25,9 @@
 ---
 ### 📈 Summary and Business Impact
 * **AD users and groups synced to Okta (Lab 1):** Joiner and mover verified by Python API.
-* **OIDC SSO OIDC app integrated with Okta SSO (Lab 2):** .Group-based assignment.Login verified in logs. 
-* **MFA Policy Enrollment policy + authentication policy (Lab 3):**. Okta Verify required.
-* **Leaver Audit Logging Leaver deactivated by API (Lab 4):**. Sessions revoked, 204. ACTIVE → DEPROVISIONED.
+* **OIDC SSO OIDC app integrated with Okta SSO (Lab 2):** Group-based assignment.Login verified in logs. 
+* **MFA Policy Enrollment policy + authentication policy (Lab 3):** Okta Verify required.
+* **Leaver Audit Logging Leaver deactivated by API (Lab 4):** Sessions revoked, 204. ACTIVE → DEPROVISIONED.
 ---
 
 ### 🛠️ Key Skills Demonstrated
