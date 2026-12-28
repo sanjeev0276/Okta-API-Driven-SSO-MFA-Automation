@@ -192,14 +192,13 @@
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
 
 ### 📊 Project Metrics
-**Scope:**  Lab demo with 4 fictional identities.Built to show full IGA lifecycle, not production scale.
+**Scope:** Lab demo with 1 fictional identity and 2 AD groups. Built to show full Okta SSO/MFA lifecycle, not production scale.
 | Metric | Count |
 | --- | --- |
-| Identities Managed | 4 |
-| Roles Created | 2 |
-| Entitlements Created | 5+ |
-| SoD Violations Found | 1 |
-| Certification Completed | 1 |
+| Distinct Okta APIs | 16 |
+| OAuth 2.0 Scopes | 6 |
+| SOC 2 Controls Mapped | 5 |
+| AD Groups | 2 |
 
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
