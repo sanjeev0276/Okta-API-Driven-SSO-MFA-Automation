@@ -31,10 +31,10 @@
 ---
 
 ### 🛠️ Key Skills Demonstrated
-* Identity Foundation , SailPoint IIQ , Identity Cube , Aggregation & Correlation
-* RBAC , Entitlements , HR Source , File Connector , Roles
-* SoD , Policy Violations , Remediation
-* Access Certification , Requests , JML Lifecycle
+* AD to Okta identity sync, group-based provisioning, API verification.
+* OIDC SSO integration, OAuth 2.0 private-key JWT, group app assignment.
+* MFA enrollment policy, app sign-in policy, Okta Verify enforcement.
+* Leaver deactivation, session revocation, System Log audit evidence.
   
 ### 🧰 Technologies Used
 | Category | Technologies |
