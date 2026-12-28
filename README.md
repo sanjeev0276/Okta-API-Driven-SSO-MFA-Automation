@@ -174,9 +174,8 @@
   ![Okta-APIs-Used-In-Lab04](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Okta-APIs-Used-In-Lab04.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
-<br>
 
-#### Architecture Diagram
+ #### Architecture Diagram
 ![Architecture Diagram](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Architecture-Diagram.png)
 * **Leaver-After-API:**  
   ![Leaver-After-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-After-API.png)  
