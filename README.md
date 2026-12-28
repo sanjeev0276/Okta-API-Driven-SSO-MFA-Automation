@@ -188,13 +188,5 @@
 | SoD Violations Found | 1 |
 | Certification Completed | 1 |
 
-### 🏢 Real-World Enterprise Mapping
-| Lab | Enterprise Use Case |
-|------|------|
-| 👥 Lab 1 | HR Authoritative Source |
-| 🔑 Lab 2 | Birthright Access |
-| ⚖️ Lab 3 | Compliance Controls |
-| ✍️ Lab 4 | Quarterly Access Reviews |
-
 ---
 **🌐 Connect with me on LinkedIn:** 🔗 www.linkedin.com/in/sanjeev-shrestha-iam
