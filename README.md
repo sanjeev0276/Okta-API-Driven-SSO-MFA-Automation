@@ -134,14 +134,14 @@
    - get_oidc_login_url.py
      
 **💡 Okta-APIs-Used-In-Lab03:**  
-  ![Okta-APIs-Used-In-Lab03](Lab02-OIDC-SSO-App-Integration/Screenshots/Okta-APIs-Used-In-Lab03.png)  
+  ![Okta-APIs-Used-In-Lab03](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Okta-APIs-Used-In-Lab03.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 3 Diagrams And Screenshots ➡️</strong></summary>
 
 <br>
 
 #### Architecture Diagram
-![Architecture Diagram](Lab03-SoD-Policy-Violations/Screenshots/Architecture-Diagram.png)
+![Architecture Diagram](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Architecture-Diagram.png)
 
 * **Entitlements-Created:**  
   ![Entitlements-Created](Lab03-SoD-Policy-Violations/Screenshots/Entitlements-Created.png)
