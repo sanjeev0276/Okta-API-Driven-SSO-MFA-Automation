@@ -1,0 +1,16 @@
+Project Name: Okta-API-Driven-SSO-MFA-Automation
+
+Lab 01: Users/Groups API Automation, 6 screenshots.
+Lab 02: OIDC SSO App Integration, 5 screenshots.
+Lab 03: MFA Authentication Policy Automation, 5 screenshots.
+Lab 04: Leaver Automation and Audit Logging, 6 screenshots.
+
+Total: 4 labs and 22 planned screenshots.
+
+3 key Take Away and Learning:
+
+1. Leaver disabled in AD, deactivated in Okta by API. ACTIVE → DEPROVISIONED.
+
+2. Deactivate is not enough. Revoke Okta sessions too. DELETE sessions = 204. 
+
+3. System Log proves it all. Deactivate, revoke, denied login. Audit evidence for SOC 2 mapping.
