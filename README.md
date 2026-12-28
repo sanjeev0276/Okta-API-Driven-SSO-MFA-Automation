@@ -24,12 +24,12 @@
 
 ---
 ### 📈 Summary and Business Impact
-* **One trusted source for every identity (Lab 1):** HR feed becomes the single truth. No manual accounts, no duplicate identities.
-* **Movers get the right access automatically (Lab 1 and Lab 2):** When Ravi moved Finance → IT, he lost Finance access and gained IT access. No leftover access.
-* **Leavers lose access fast (Lab 1 and Lab 4):** Contractor was marked Terminated, then all remaining access was revoked and verified gone. No orphan accounts.
-* **Fraud risk is caught and fixed (Lab 3):** No one can both create and approve a payment. The violation was found (1), fixed, and re-checked (0).
-* **Every recorded access decision is traceable (Lab 4):** Managers reviewed access, approved or revoked it. Full history saved — who, what, when. 
+* **AD users and groups synced to Okta (Lab 1):** Joiner and mover verified by Python API.
+* **OIDC SSO OIDC app integrated with Okta SSO (Lab 2):** .Group-based assignment.Login verified in logs. 
+* **MFA Policy Enrollment policy + authentication policy (Lab 3):**. Okta Verify required.
+* **Leaver Audit Logging Leaver deactivated by API (Lab 4):**. Sessions revoked, 204. ACTIVE → DEPROVISIONED.
 ---
+
 ### 🛠️ Key Skills Demonstrated
 * Identity Foundation , SailPoint IIQ , Identity Cube , Aggregation & Correlation
 * RBAC , Entitlements , HR Source , File Connector , Roles
