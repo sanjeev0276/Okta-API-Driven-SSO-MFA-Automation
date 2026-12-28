@@ -159,13 +159,12 @@
 
 ---
 ### [↑ Back to Lab Execution Status](#lab-execution-status)
-
 <a id="lab-4-JML-Lifecycle"></a>
-### 🔍 Lab 4: Access Certification and Requests
+### 🔍 Lab 4: Leaver Audit Logging Automation
 **🔑 Key Learnings and Takeaways:**
-* A review is a check-up. Manager asks: Do they still need this? Yes — approve. No — revoke.
-* Leavers must lose access fast. Contractor terminated, had still IT access. Review caught it and Revoked it. Old access left alone is breach.
-* Access should be asked for. Asha asked for Finance-Reports-Read. Manager approved/granted it. Auditors check: who asked, approved, when.
+* Leaver disabled in AD, deactivated in Okta by API. ACTIVE → DEPROVISIONED.
+* Deactivate is not enough. Revoke Okta sessions too. DELETE sessions = 204.
+* System Log proves it all. Deactivate, revoke, denied login. Audit evidence for SOC 2 mapping.
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
 
