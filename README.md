@@ -6,8 +6,8 @@
 [![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square)](https://github.com/sanjeev0276)
 
 **• Author:** Sanjeev Shrestha | DFW, TX  
-**• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory | Engineer <br>
-**• Environment:** Okta Workforce, REST API, Terraform, GitHub | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
+**• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory <br>
+**• Environment:** Okta Workforce, REST API, GitHub | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
