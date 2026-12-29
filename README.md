@@ -128,7 +128,7 @@
    - get_mfa_group.py
    - get_mfa_enrollment_policy.py
    - get_access_policy.py
-   - ..rest Pthyon-Scripts folder
+   - ..rest in Python-Scripts folder
      
 **💡 Okta-APIs-Used-In-Lab03:**  
   ![Okta-APIs-Used-In-Lab03](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Okta-APIs-Used-In-Lab03.png)  
