@@ -13,6 +13,8 @@
  ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
 - **AD Agent:** directory integration and synchronization.
 - **Python/REST:** API-based verification and automation.
+- **Terraform:** AD-synced groups referenced as data sources.
+- **GitHub Actions:** Python syntax check on every push.
 --- 
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
