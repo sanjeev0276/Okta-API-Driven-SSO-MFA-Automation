@@ -181,7 +181,7 @@
   ![Leaver-Before-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Before-API.png)  
 * **Leaver-Deactivate-Revoke-API:**  
   ![Leaver-Deactivate-Revoke-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Deactivate-Revoke-API.png)
-* **SOC 2 Mapping:** CC6.1 Logical Access, CC6.2 Provisioning/Deprovisioning, CC6.3 Access Removal, CC7.2 System Monitoring, CC7.3 Anomaly Detection.
+* **SOC 2 Mapping:** CC6.1 Logical Access, CC6.2 Provisioning/Deprovisioning, CC6.3 Access Removal, CC7.2 System Monitoring
 </details>
 
 ---
@@ -193,7 +193,7 @@
 | --- | --- |
 | Distinct Okta APIs | 16 |
 | OAuth 2.0 Scopes | 6 |
-| SOC 2 Controls Mapped | 5 |
+| SOC 2 Controls Mapped | 4 |
 | AD Groups | 2 |
 
 ---
