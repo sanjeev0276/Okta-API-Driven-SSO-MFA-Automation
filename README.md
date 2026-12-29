@@ -1,6 +1,6 @@
 ## 📦 Okta: API-Driven SSO/MFA Automation    
 [![Okta](https://img.shields.io/badge/Okta-Workforce-00297A?style=flat-square)](https://github.com/sanjeev0276)
-[![SSO](https://img.shields.io/badge/SSO-SAML_OIDC-007DC1?style=flat-square)](https://github.com/sanjeev0276)
+[![SSO](https://img.shields.io/badge/SSO-OIDC-007DC1?style=flat-square)](https://github.com/sanjeev0276)
 [![MFA](https://img.shields.io/badge/MFA-Policies-1A5D1A?style=flat-square)](https://github.com/sanjeev0276)
 [![API](https://img.shields.io/badge/API--Driven-REST-6C3483?style=flat-square)](https://github.com/sanjeev0276)
 [![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square)](https://github.com/sanjeev0276)
@@ -128,11 +128,7 @@
    - get_mfa_group.py
    - get_mfa_enrollment_policy.py
    - get_access_policy.py
-   - create_mfa_test_user.py
-   - get_mfa_logs_factors.py
-   - rescue_remove_me_from_mfa_group.py
-   - get_embed_link.py
-   - get_oidc_login_url.py 
+   - ..rest Pthyon-Scripts folder
      
 **💡 Okta-APIs-Used-In-Lab03:**  
   ![Okta-APIs-Used-In-Lab03](Lab03-MFA-Authentication-Policy-Automation/Screenshots/Okta-APIs-Used-In-Lab03.png)  
