@@ -40,11 +40,11 @@
 ### 🧰 Technologies Used
 | Category | Technologies |
 |-----------|-------------|
-| Identity Provider | Okta Workforce Identity Cloud |
-| Directory | Microsoft Active Directory, Okta AD Agent |
+| Identity | Okta Workforce, AD, AD Agent |
 | Authentication | OIDC, OAuth 2.0, MFA, Okta Verify |
-| Automation & IaC | Python, REST APIs, Terraform |
-| AI-Assisted Engineering | Claude, ChatGPT, Copilot |
+| Automation | Python, REST, Private-key JWT |
+| IaC / CI | Terraform, GitHub Actions |
+| AI-Assisted | Claude, ChatGPT, Copilot |
 
  ##### 💡 Python-Scripts-Used-In-All-Labs:
     - get_okta_token.py
