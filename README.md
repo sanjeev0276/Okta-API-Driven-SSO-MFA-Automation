@@ -4,7 +4,7 @@
 [![MFA](https://img.shields.io/badge/MFA-Policies-1A5D1A?style=flat-square)](https://github.com/sanjeev0276)
 [![API](https://img.shields.io/badge/API--Driven-REST-6C3483?style=flat-square)](https://github.com/sanjeev0276)
 [![Python](https://img.shields.io/badge/Python-Automation-3776AB?style=flat-square)](https://github.com/sanjeev0276)
-
+[![Terraform](https://img.shields.io/badge/Terraform-IaC-844FBA?style=flat-square)](https://github.com/sanjeev0276)
 **• Author:** Sanjeev Shrestha | DFW, TX  
 **• Target Roles:** IAM/IGA Engineer | Entra ID | Okta | SailPoint | Active Directory <br>
 **• Environment:** Okta Workforce, REST API, GitHub | <small><i>Original project. Fictional data. No affiliation.</i></small> <br>
@@ -43,7 +43,7 @@
 | Identity Provider | Okta Workforce Identity Cloud |
 | Directory | Microsoft Active Directory, Okta AD Agent |
 | Authentication | OIDC, OAuth 2.0, MFA, Okta Verify |
-| Automation | Python, REST APIs, Private-key JWT |
+| Automation & IaC | Python, REST APIs, Terraform |
 | AI-Assisted Engineering | Claude, ChatGPT, Copilot |
 
  ##### 💡 Python-Scripts-Used-In-All-Labs:
