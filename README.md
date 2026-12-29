@@ -11,7 +11,8 @@
 **• LinkedIn**: www.linkedin.com/in/sanjeev-shrestha-iam
 ### 🗺️ Overall Architecture Overview 
  ![Architecture_Overview](Overall-Architecture-Diagram-V2.png)
- 
+- **AD Agent:** directory integration and synchronization.
+- **Python/REST:** API-based verification and automation.
 --- 
 ### 🧭 Quick Navigation and Status
 <a id="lab-execution-status"></a>
