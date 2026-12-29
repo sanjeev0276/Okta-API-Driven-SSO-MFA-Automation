@@ -170,7 +170,7 @@
   ![Okta-APIs-Used-In-Lab04](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Okta-APIs-Used-In-Lab04.png)  
 <details>
 <summary>🖼️ <strong>CLICK HERE To View LAB 4 Diagrams And Screenshots ➡️</strong></summary>
-
+ 
  #### Architecture Diagram
 ![Architecture Diagram](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Architecture-Diagram.png)
 * **Leaver-After-API:**  
@@ -181,6 +181,7 @@
   ![Leaver-Before-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Before-API.png)  
 * **Leaver-Deactivate-Revoke-API:**  
   ![Leaver-Deactivate-Revoke-API](Lab04-Leaver-Audit-Logging-Automation/Screenshots/Leaver-Deactivate-Revoke-API.png)
+* **SOC 2 Mapping:** CC6.1 Logical Access, CC6.2 Provisioning/Deprovisioning, CC6.3 Access Removal, CC7.2 System Monitoring, CC7.3 Anomaly Detection.
 </details>
 
 ---
