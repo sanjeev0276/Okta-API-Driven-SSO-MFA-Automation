@@ -44,8 +44,7 @@
 |-----------|-------------|
 | Identity | Okta Workforce, AD, AD Agent |
 | Authentication | OIDC, OAuth 2.0, MFA, Okta Verify |
-| Automation | Python, REST, Private-key JWT |
-| IaC / CI | Terraform, GitHub Actions |
+| Automation & IaC/CI | Python, REST, Private-key JWT, Terraform |
 | AI-Assisted | Claude, ChatGPT, Copilot |
 
  ##### 💡 Python-Scripts-Used-In-All-Labs:
